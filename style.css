@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 80px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+}
+
+#counter {
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.dark-mode {
+  background: #121212;
+  color: white;
+}
+
+.dark-btn {
+  margin-top: 20px;
+  background: black;
+  color: white;
+  border-radius: 8px;
+}
+
+.dark-mode .dark-btn {
+  background: white;
+  color: black;
+}
